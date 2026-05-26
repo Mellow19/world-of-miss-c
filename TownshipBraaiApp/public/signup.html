@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Join Miss C Kasi Flavors</title>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+
+<script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-firestore-compat.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="industrial-bg auth-page">
+    <div class="auth-container">
+        <h1>MISS C <span class="rust-text">KASI FLAVORS</span></h1>
+        <p>Create an account to start ordering</p>
+        
+       <form id="signup-form">
+    <input type="text" name="fullName" placeholder="Full Name" required>
+    <input type="email" name="email" placeholder="Email Address" required>
+    <input type="password" name="password" placeholder="Create Password" required>
+    <button type="submit" class="btn-main">SIGN UP</button>
+</form>
+        
+        <p style="margin-top:20px;">Already a regular? <a href="login.html">Login here</a></p>
+    </div>
+    <script type="module" src="js/auth.js"></script>
+</body>
+</html>

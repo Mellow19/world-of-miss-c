@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bakery - World of Miss C</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+    <div class="container nav-flex">
+        <div class="logo">
+    <a href="index.html" class="logo-link">WORLD OF MISS C</a>
+</div>
+        <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="bakery.html">Bakery</a></li>
+    <li><a href="contact.html">Contact</a></li>
+</ul>
+    </div>
+</nav>
+  <section class="bakery-page">
+    <h1 class="section-title">World of Miss C <span>Bakery Menu</span></h1>
+
+   <div class="filter-container">
+    <button class="filter-btn active" onclick="filterCategory('all')">View All</button>
+    <button class="filter-btn" onclick="filterCategory('goodies')">Baked Goodies</button>
+    <button class="filter-btn" onclick="filterCategory('kiddies')">Kiddies Parties</button>
+    <button class="filter-btn" onclick="filterCategory('adults')">Adults & Decor</button>
+    <button class="filter-btn" onclick="filterCategory('shower')">Baby Showers</button>
+    <button class="filter-btn" onclick="filterCategory('wedding')">Weddings</button>
+</div>
+
+    <div class="cake-grid" id="cakeGrid">
+
+        <div class="cake-card goodies">
+    <img src="images/bread-rolls.png" alt="Freshly Baked Bread">
+    <div class="cake-info">
+        <h3>Bread & Rolls</h3>
+        <p>Freshly baked daily</p>
+        <ul class="price-list">
+            <li>Bread: From R15</li>
+            <li>Buns/Rolls: From R20</li>
+        </ul>
+       <a href="https://wa.me/27712278426?text=Hi!%20I'm%20interested%20in%20ordering%20Bread%20%26%20Rolls" class="order-btn">ENQUIRE ON WHATSAPP</a>
+    </div>
+</div>
+
+<div class="cake-card goodies">
+    <img src="images/potch.jpg" alt="Potch">
+    <div class="cake-info">
+        <h3>Potch</h3>
+        <ul class="price-list">
+            <li>Packet: From R20</li>
+            <li>5L: R200 | 10L: R350 | 20L: R550</li>
+        </ul>
+       <a href="https://wa.me/27712278426?text=Hi!%20I'm%20interested%20in%20ordering%20Potch" class="order-btn">ENQUIRE ON WHATSAPP</a>
+    </div>
+</div>
+
+<div class="cake-card goodies">
+    <img src="images/biscuits.jpg" alt="Homemade Biscuits">
+    <div class="cake-info">
+        <h3>Homemade Biscuits</h3>
+        <ul class="price-list">
+            <li>Packet: From R20</li>
+            <li>5L: R250 | 10L: R480 | 20L: R750</li>
+        </ul>
+        <a href="https://wa.me/27712278426?text=Hi!%20I'm%20interested%20in%20ordering%20Homemade%20Biscuits" class="order-btn">ENQUIRE ON WHATSAPP</a>
+    </div>
+</div>
+
+<div class="cake-card goodies">
+    <img src="images/muffins.jpg" alt="Raisin Muffins">
+    <div class="cake-info">
+        <h3>Potch Raisin Muffins</h3>
+        <ul class="price-list">
+            <li>Packet: From R20</li>
+            <li>5L: R300 | 10L: R580 | 20L: R1 050</li>
+        </ul>
+        <a href="https://wa.me/27712278426?text=Hi!%20I'm%20interested%20in%20ordering%20Potch%20Raisin%20Muffins" class="order-btn">ENQUIRE ON WHATSAPP</a>
+    </div>
+</div>
+
+        <div class="cake-card kiddies">
+            <div class="cake-images">
+                <img src="images/kiddies-girl1.jpg" alt="Girl Character Cake">
+                <img src="images/kiddies-girl2.jpg" alt="Girl Character Cake 2">
+            </div>
+            <div class="cake-info">
+                <h3>Girls Character Cakes</h3>
+                <p>Standard or Dripping styles available.</p>
+                <ul class="price-list">
+                    <li>Standard: From R500</li>
+                    <li>Dripping: From R600</li>
+                    <li>2 Tiers: From R1,000</li>
+                    <li>3 Tiers: From R1,500</li>
+                </ul>
+                <a href="https://wa.me/27712278426?text=I'm%20interested%20in%20a%20Girls%20Character%20Cake" class="order-btn">Enquire on WhatsApp</a>
+            </div>
+        </div>
+
+        <div class="cake-card kiddies">
+            <div class="cake-images">
+                <img src="images/kiddies-boy1.jpg" alt="Boy Character Cake">
+                <img src="images/kiddies-boy2.jpg" alt="Boy Character Cake 2">
+            </div>
+            <div class="cake-info">
+                <h3>Boys Character Cakes</h3>
+                <p>Action-packed designs for your little hero.</p>
+                <ul class="price-list">
+                    <li>Standard: From R500</li>
+                    <li>Dripping: From R600</li>
+                    <li>2 Tiers: From R1,000</li>
+                    <li>3 Tiers: From R1,500</li>
+                </ul>
+                <a href="https://wa.me/27712278426?text=I'm%20interested%20in%20a%20Boys%20Character%20Cake" class="order-btn">Enquire on WhatsApp</a>
+            </div>
+        </div>
+
+        <div class="cake-card adults">
+            <div class="cake-images">
+                <img src="images/adult-naked1.jpeg" alt="Naked Cake">
+                <img src="images/adult-drip1.jpeg" alt="Dripping Cake">
+            </div>
+            <div class="cake-info">
+                <h3>Adult Celebration Cakes</h3>
+                <p>Modern, elegant, and stylish finishes.</p>
+                <ul class="price-list">
+                    <li>Naked Cakes: From R450</li>
+                    <li>Character: From R600</li>
+                    <li>Dripping: From R700</li>
+                    <li>Tiered (2-4): From R1,700</li>
+                </ul>
+                <a href="https://wa.me/27712278426?text=I'm%20interested%20in%20an%20Adult%20Celebration%20Cake" class="order-btn">Order Now</a>
+            </div>
+        </div>
+
+        <div class="cake-card shower">
+            <div class="cake-images">
+                <img src="images/shower1.jpg" alt="Baby Shower Cake">
+                <img src="images/shower2.jpg" alt="Baby Shower Cake 2">
+            </div>
+            <div class="cake-info">
+                <h3>Baby Shower Cakes</h3>
+                <p>Celebrate your new arrival with sweetness.</p>
+                <ul class="price-list">
+                    <li>Standard: From R650</li>
+                    <li>2 Tiers: R1,000</li>
+                    <li>3 Tiers: R1,500</li>
+                </ul>
+                <a href="https://wa.me/27712278426?text=I'm%20interested%20in%20a%20Baby%20Shower%20Cake" class="order-btn">Order Now</a>
+            </div>
+        </div>
+
+        <div class="cake-card wedding">
+            <div class="cake-images">
+                <img src="images/wedding1.jpg" alt="Wedding Cake 1">
+                <img src="images/wedding2.png" alt="Wedding Cake 2">
+            </div>
+            <div class="cake-info">
+                <h3> Wedding Cakes</h3>
+                <p>Luxury tiered cakes for your big day.</p>
+                <ul class="price-list">
+                    <li>Standard: From R750</li>
+                    <li> Naked: From R600</li>
+                    <li>2 Tiers: From R1,700</li>
+                    <li>3 Tiers: From R4,500</li>
+                    <li>4 Tiers: From R6,000</li>
+                </ul>
+                <a href="https://wa.me/27712278426?text=I'm%20enquiring%20about%20a%20Wedding%20Cake" class="order-btn">Request Quote</a>
+            </div>
+        </div>
+
+        <div class="cake-card all">
+            <div class="cake-images">
+                <img src="images/cupcake-plain.jpeg" alt="Cupcake">
+                <img src="images/cupcake-char.jpeg" alt="Character Cupcake">
+            </div>
+            <div class="cake-info">
+                <h3>Cupcakes & Sweet Treats</h3>
+                <ul class="price-list">
+                    <li>Plain Cupcakes: From R10</li>
+                    <li>Character Cupcakes: From R15</li>
+                    <li>Bar One Cakes: From R150</li>
+                    <li>Beer Box: From R300 - R600</li>
+                </ul>
+                <a href="https://wa.me/27712278426?text=I'd%20like%20to%20order%20cupcakes/treats" class="order-btn">Order Treats</a>
+            </div>
+        </div>
+
+    </div>
+</section>
+   <footer class="main-footer">
+    <div class="container footer-grid">
+        <div class="footer-brand">
+            <h3>WORLD OF MISS C</h3>
+            <p>Authentic Kasi Flavors Since 2015</p>
+        </div>
+        
+       <div class="footer-links">
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="about.html">Our Story</a></li>
+                <li><a href="bakery.html">Our Bakery</a></li>
+                <li><a href="contact.html">Locations</a></li>
+              <!-- This logic will show/hide based on login status -->
+        <li id="auth-link"><a href="login.html">Login</a></li>
+        <li id="logout-item" style="display: none;"><a href="#" id="btn-logout">Logout</a></li>
+    </ul>
+        </div>
+
+
+        <div class="footer-socials">
+            <h4>Join the Community</h4>
+            <div class="social-links-wrapper">
+    <div class="social-header">
+        <p>Follow our journey for daily specials & Kasi flavors!</p>
+        <span class="brand-line"></span>
+    </div>
+           <div class="footer-icons">
+   <!-- Facebook Link (Updated from your screenshot) -->
+    <a href="https://web.facebook.com/profile.php?id=61587211880823" target="_blank" class="social-btn facebook">
+        <i class="fab fa-facebook-f"></i>
+    </a>
+
+    <!-- Email Link -->
+    <a href="mailto:missccater@gmail.com" title="Email Us">
+                <i class="fas fa-envelope"></i>
+    </a>
+    <!-- WhatsApp Icon -->
+    <a href="https://wa.me/27712278426" class="social-btn"><i class="fa-brands fa-whatsapp"></i></a>
+</div>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2026 World of Miss C. All Rights Reserved.</p>
+    </div>
+</footer>
+
+    <script>
+        function filterCategory(category) {
+            console.log("Filtering started for: " + category);
+            
+            const cards = document.querySelectorAll('.cake-card');
+            const buttons = document.querySelectorAll('.filter-btn');
+
+            // 1. Remove active class from all buttons
+            buttons.forEach(btn => btn.classList.remove('active'));
+            
+            // 2. Add active class to the button that was clicked
+            if (event && event.currentTarget) {
+                event.currentTarget.classList.add('active');
+            }
+
+            // 3. Show or Hide the cards
+            cards.forEach(card => {
+                if (category === 'all') {
+                    card.style.display = 'flex';
+                } else if (card.classList.contains(category)) {
+                    card.style.display = 'flex';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+
+        // Add this to make sure 'All' is selected by default when page loads
+        window.onload = function() {
+            filterCategory('all');
+        };
+    </script>
+</body>
+</html>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>World of Miss C - Admin Dashboard</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body class="industrial-bg">
+    <div class="admin-container">
+        <header>
+            <h1>Miss C Kasi Flavors Dashboard</h1>
+            <p>Managing Uraniaville & Ext 12 Branches</p>
+        </header>
+
+        <section class="stats-grid">
+            <div class="stat-card">
+                <h3>Total Orders</h3>
+                <p id="order-count">0</p>
+            </div>
+            <div class="stat-card">
+                <h3>Current Admin</h3>
+                <p id="admin-name">Lerato Chauke</p>
+            </div>
+        </section>
+
+        <button id="logout-btn" class="btn-main">Logout</button>
+    </div>
+<section class="admin-messages">
+    <h2>Customer Inquiries</h2>
+    <div id="admin-chat-list">
+        <!-- Messages will pop up here automatically -->
+    </div>
+</section>
+    <!-- Security Script: Kicks out non-admins -->
+    <script type="module" src="../js/auth.js"></script>
+</body>
+</html>

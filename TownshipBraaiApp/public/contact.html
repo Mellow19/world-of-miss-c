@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | World of Miss C</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body class="textured-bg"> <!-- Reusing that concrete texture for consistency -->
+
+    <!-- Insert your shared Header/Navbar here -->
+<nav class="navbar">
+    <div class="container nav-flex">
+       <div class="logo">
+    <a href="index.html" class="logo-link">WORLD OF MISS C</a>
+</div>
+        <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="bakery.html">Bakery</a></li>
+    <li><a href="contact.html">Contact</a></li>
+</ul>
+    </div>
+</nav>
+
+    <section class="contact-section section-padding">
+        <div class="container">
+            <h1 class="section-title-vibrant">Get In Touch</h1>
+            
+            <div class="contact-grid">
+                <!-- Branch Information -->
+                <div class="contact-info">
+    <!-- Uraniaville Branch -->
+    <div class="location-card">
+        <div class="card-header">
+            <i class="fas fa-store"></i>
+            <h3>Uraniaville Branch</h3>
+            <p>Klerksdorp, North West</p>
+        </div>
+        <div class="map-wrapper">
+           
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3558.665338529018!2d26.631480399999997!3d-26.8823718!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1e96f060089f7319%3A0x9acc61c660026405!2s28%20Meteor%20Rd%2C%20Uraniaville%2C%20Klerksdorp%2C%202570!5e0!3m2!1sen!2sza!4v1778068432854!5m2!1sen!2sza" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+    </div>
+
+    <!-- Ext 12 Branch -->
+    <div class="location-card">
+        <div class="card-header">
+            <i class="fas fa-map-marker-alt"></i>
+            <h3>Ext 12 Branch</h3>
+            <p>Klerksdorp, North West</p>
+        </div>
+        <div class="map-wrapper">
+            <iframe src="https://www.google.com/maps/embed?pb=!3m2!1sen!2sza!4v1778068561229!5m2!1sen!2sza!6m8!1m7!1s18MTZw2DMzRyjOK2o8Ol9g!2m2!1d-26.90217808172897!2d26.60812756332617!3f189.09576144147678!4f-17.442580558055454!5f0.7820865974627469" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+    </div>
+</div>
+
+                <!-- Contact Form -->
+           
+<form class="contact-form" action="https://formspree.io/f/xvzdaoav" method="POST">
+    <div class="input-group">
+        <label for="name">Name</label>
+        <input type="text" name="name" id="name" placeholder="Your Name" required>
+    </div>
+    <div class="form-group">
+    <label for="inquiry-type">What are you inquiring about?</label>
+    <select id="inquiry-type" name="inquiry-type" required>
+        <option value="" disabled selected>Select a category...</option>
+        <option value="cake">Custom Cake Order</option>
+        <option value="catering">Catering Services</option>
+        <option value="platter">Platters & Snacks</option>
+        <option value="other">General Inquiry</option>
+    </select>
+</div>
+    <div class="input-group">
+        <label for="email">Email</label>
+        <input type="email" name="email" id="email" placeholder="Your Email" required>
+    </div>
+    <div class="input-group">
+        <label for="message">Message</label>
+        <textarea name="message" id="message" placeholder="How can we help you today?" required></textarea>
+    </div>
+    <!-- The cat-btn you've used for branding -->
+    <button type="submit" class="cat-btn">Send Message</button>
+</form>
+            </div>
+        </div>
+    </section>
+    <div class="operating-hours-container">
+    <h2 class="section-title">Trading Hours</h2>
+    <div class="hours-grid">
+        <!-- Ext 12 Branch -->
+        <div class="hours-card">
+            <h3>Ext 12 Branch</h3>
+            <ul>
+                <li><span>Mon - Fri:</span> 07:00 am - 18:00 pm</li>
+                <li><span>Saturday:</span> 07:30 am - 17:00 pm</li>
+                <li><span>Sun & Holidays:</span> 08:00 am - 15:00 pm</li>
+            </ul>
+        </div>
+
+        <!-- Uraniaville Branch -->
+        <div class="hours-card">
+            <h3>Uraniaville Branch</h3>
+            <ul>
+                <li><span>Mon - Fri:</span> 07:30 am - 17:00 pm</li>
+                <li><span>Saturday:</span> 08:00 am - 13:00 pm</li>
+                <li><span>Sun & Holidays:</span> Closed</li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+    <!-- Insert your shared Footer here -->
+<footer class="main-footer">
+    <div class="container footer-grid">
+        <div class="footer-brand">
+            <h3>WORLD OF MISS C</h3>
+            <p>Authentic Kasi Flavors Since 2015</p>
+        </div>
+        
+       <div class="footer-links">
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="about.html">Our Story</a></li>
+                <li><a href="bakery.html">Our Bakery</a></li>
+                <li><a href="contact.html">Locations</a></li>
+              <!-- This logic will show/hide based on login status -->
+        <li id="auth-link"><a href="login.html">Login</a></li>
+        <li id="logout-item" style="display: none;"><a href="#" id="btn-logout">Logout</a></li>
+    </ul>
+        </div>
+
+
+         <div class="footer-socials">
+            <h4>Join the Community</h4>
+            <div class="social-links-wrapper">
+    <div class="social-header">
+        <p>Follow our journey for daily specials & Kasi flavors!</p>
+        <span class="brand-line"></span>
+    </div>
+           <div class="footer-icons">
+   <!-- Facebook Link (Updated from your screenshot) -->
+    <a href="https://web.facebook.com/profile.php?id=61587211880823" target="_blank" class="social-btn facebook">
+        <i class="fab fa-facebook-f"></i>
+    </a>
+
+    <!-- Email Link -->
+    <a href="mailto:missccater@gmail.com" title="Email Us">
+                <i class="fas fa-envelope"></i>
+    </a>
+    <!-- WhatsApp Icon -->
+    <a href="https://wa.me/27712278426" class="social-btn"><i class="fa-brands fa-whatsapp"></i></a>
+</div>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2026 World of Miss C. All Rights Reserved.</p>
+    </div>
+</footer>
+</body>
+
+</html>
